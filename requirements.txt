@@ -1,4 +1,8 @@
 python-dotenv
 pandas
+certifi
+pymongo[srv]
+pymongo
+ipykernel
 
 # -e .
